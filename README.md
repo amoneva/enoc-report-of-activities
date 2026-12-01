@@ -5,7 +5,9 @@ This repository serves as a collaborative space to maintain and update ENOC's re
 - Activities should be listed in reverse chronological order (most recent first).
 
 # ENOC's Report of Activities 2025-2026
-
+## November 2026
+- Held the tenth co-chairs meeting
+  
 ## October 2026
 - Held the ninth co-chairs meeting
 
